@@ -1,0 +1,13 @@
+h1 {
+  color: darkblue;
+  text-align: center;
+}
+
+.car-card {
+  border: 2px solid #ddd;
+  padding: 15px;
+  border-radius: 8px;
+  width: 350px;
+  margin: 20px auto;
+  text-align: center;
+}
